@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gallery — Before</title>
+  <!-- CAUSE 1: render-blocking CSS -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- CAUSE 2: render-blocking JS in head -->
+  <script src="script.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <h1>Nouveau Gallery</h1>
+  </header>
+  <!-- CAUSE 3: LCP image with no dimensions, no preload -->
+  <img class="hero-img" src="https://picsum.photos/seed/nouveau/2400/1600" alt="Hero">
+  <main class="grid" id="grid"></main>
+</body>
+</html>

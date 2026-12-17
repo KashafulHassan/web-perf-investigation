@@ -1,0 +1,10 @@
+/* Palette: Tangerine Orange #E65100 | White #FFFFFF | Acid Lime #C6FF00 */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, serif; background: #FFFFFF; color: #E65100; }
+.hero { background: #E65100; color: #FFFFFF; padding: 2rem; }
+.hero h1 { margin: 0; font-size: 2.5rem; }
+/* CAUSE 4: web font loaded late causes layout shift */
+.hero-img { width: 100%; height: 60vh; object-fit: cover; display: block; }
+/* CAUSE 5: CLS — grid items get no reserved height until JS injects them */
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; padding: 1rem; }
+.card { background: #C6FF00; padding: 1rem; }
